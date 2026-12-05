@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --ink: #17233b;
+  --muted: #718096;
+  --surface: #ffffff;
+  --page: #f4f7fb;
+  --primary: #3157c8;
+}
+* { box-sizing: border-box; }
+body {
+  font-family: 'Cairo', Tahoma, sans-serif;
+  color: var(--ink);
+  background: linear-gradient(145deg, #f4f7fb 0%, #edf2ff 100%);
+  min-height: 100vh;
+}
+.eyebrow {
+  display: inline-block;
+  color: var(--primary);
+  background: #e6edff;
+  border-radius: 999px;
+  padding: .35rem .9rem;
+  font-size: .85rem;
+  font-weight: 700;
+}
+header h1 { color: #1c2c50; }
+.card { border-radius: 18px; background: var(--surface); }
+.section-title { color: #263b68; font-weight: 800; }
+.form-label { font-weight: 700; color: #455574; }
+.form-control {
+  border-radius: 11px;
+  padding: .75rem .9rem;
+  border-color: #dce3ef;
+}
+.form-control:focus {
+  border-color: #8ba5f5;
+  box-shadow: 0 0 0 .2rem rgba(49, 87, 200, .12);
+}
+.btn { border-radius: 11px; padding: .65rem 1.2rem; font-weight: 700; }
+.btn-primary { background: var(--primary); border-color: var(--primary); }
+.count-pill {
+  color: #3157c8;
+  background: #eaf0ff;
+  padding: .3rem .75rem;
+  border-radius: 999px;
+  font-size: .85rem;
+  font-weight: 700;
+}
+.students-list { display: grid; gap: .65rem; }
+.student-item, .report-student {
+  border: 1px solid #e7ecf4;
+  border-radius: 12px;
+  padding: .8rem 1rem;
+  background: #fbfcff;
+}
+.student-item { display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
+.student-name { font-weight: 700; }
+.student-meta { color: var(--muted); font-size: .85rem; }
+.empty-state { color: var(--muted); text-align: center; padding: 1rem .5rem; }
+.report-box { line-height: 1.9; }
+.report-summary {
+  background: #eff8f2;
+  border: 1px solid #d7efdf;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+.report-students { display: grid; gap: .6rem; }
+.report-student { display: flex; justify-content: space-between; gap: .8rem; }
+.report-average { color: #16834a; font-weight: 800; white-space: nowrap; }
+@media (max-width: 576px) {
+  main.container { padding-top: 2rem !important; }
+  .card-body { padding: 1.2rem !important; }
+  .student-item, .report-student { align-items: flex-start; flex-direction: column; }
+}
